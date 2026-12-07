@@ -151,4 +151,4 @@ If you find MergeASR useful in your research, please cite our preprint ([arXiv:2
 
 ## Contact
 
-Developed at the [Optical Wireless Lab](https://yuegroup.hkust.edu.hk/home), HKUST. For questions, collaborations, or FPGA bitstream inquiries, please contact **Wenhui Ou** ([Google Scholar](https://scholar.google.com/citations?user=cOd5vUMAAAAJ)) at `wouab [at] connect.ust.hk` or open a GitHub issue.
+Developed at the [Optical Wireless Lab](https://yuegroup.hkust.edu.hk/home), HKUST. For questions, collaborations, or FPGA bitstream inquiries, please contact [**Wenhui Ou**](https://kyriefes.github.io/) ([Google Scholar](https://scholar.google.com/citations?user=cOd5vUMAAAAJ)) at `wouab [at] connect.ust.hk` or open a GitHub issue.
