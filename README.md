@@ -42,6 +42,12 @@ On-board measured replays (1× real-time) on a **Xilinx Alveo U55C** (130 MHz) r
 ## FPGA Implementation
 
 <p align="center">
+  <img src="assets/u55c_fpga_board.jpg" alt="Xilinx Alveo U55C FPGA Testbench" width="66%">
+  <br>
+  <em>Xilinx Alveo U55C hardware testbench used for on-board MergeASR + OpenTPU measurements (130 MHz).</em>
+</p>
+
+<p align="center">
   <img src="assets/u55c_fpga_layout.png" alt="MergeASR Alveo U55C Routed FPGA Layout" width="96%">
   <br>
   <em>Post-implementation Vivado layout on Xilinx Alveo U55C (130 MHz on-board, 133 MHz timing-closed; WNS +0.003 ns, WHS +0.009 ns). The standalone MergeASR TM Engine (magenta, SLR0) uses 1.42% of user LUTs and 0.22% of user DSPs alongside the OpenTPU compute core (cyan).</em>
@@ -114,6 +120,7 @@ See [`algorithm/README.md`](algorithm/README.md) for running on custom audio fil
 ├── assets/
 │   ├── mergeasr_u55c_demo.gif        # Measured Alveo U55C demo 1 (Coastal Dispatch)
 │   ├── mergeasr_u55c_demo_task2.gif  # Measured Alveo U55C demo 2 (David's Task)
+│   ├── u55c_fpga_board.jpg           # Xilinx Alveo U55C hardware testbench photo
 │   ├── u55c_fpga_layout.png          # Post-implementation U55C routed floorplan
 │   └── sample_librispeech.flac       # Public-domain 6.0 s clip for offline Whisper-Medium
 ├── algorithm/
