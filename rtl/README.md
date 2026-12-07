@@ -24,6 +24,31 @@ an OpenTPU compute core.
 
 ## Plug-and-Play Interface Summary
 
+The `tm_index_engine` ports are:
+
+| Category | Signal | Direction | Width | Purpose |
+| --- | --- | --- | --- | --- |
+| Control | `clk_i` | Input | 1 bit | Clock. |
+| Control | `rst_n_i` | Input | 1 bit | Active-low reset. |
+| Control | `start_valid_i` | Input | 1 bit | Requests a layer run. |
+| Control | `start_ready_o` | Output | 1 bit | Accepts a layer start. |
+| Control | `token_count_i` | Input | 11 bits | Number of input tokens. |
+| Control | `threshold_sq_q0_16_i` | Input | 16 bits | Squared similarity threshold in Q0.16. |
+| Control | `done_valid_o` | Output | 1 bit | Indicates the result is ready. |
+| Control | `done_ready_i` | Input | 1 bit | Acknowledges the result. |
+| Control | `error_o` | Output | 1 bit | Indicates a selection error. |
+| Control | `group_count_o` | Output | 11 bits | Number of output groups (`M`). |
+| Key Stream Input | `key_valid_i` | Input | 1 bit | Marks a valid Key beat. |
+| Key Stream Input | `key_ready_o` | Output | 1 bit | Accepts a Key beat. |
+| Key Stream Input | `key_i` | Input | 4 × signed 4 bits (`[0:3]`) | Four Key elements per beat. |
+| Index Table Output | `reps_base_i` | Input | 32 bits | Representative table base address. |
+| Index Table Output | `groups_base_i` | Input | 32 bits | Assignment table base address. |
+| Index Table Output | `reloads_base_i` | Input | 32 bits | Reload table base address. |
+| Index Table Output | `write_valid_o` | Output | 1 bit | Marks a valid index word. |
+| Index Table Output | `write_ready_i` | Input | 1 bit | Accepts an index word. |
+| Index Table Output | `write_addr_o` | Output | 32 bits | Logical byte address of the index word. |
+| Index Table Output | `write_data_o` | Output | 32 bits | Index word to write. |
+
 To attach the TM Engine to your own NPU/TPU accelerator:
 
 1. **Direct Streaming Attachment (`tm_index_engine`):**
