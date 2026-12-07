@@ -13,14 +13,14 @@
 
 <br>
 
-This repository accompanies our paper **MergeASR: Efficient Automatic Speech Recognition with Lightweight Cache-Based Token Merging** ([arXiv:2611.39333](https://arxiv.org/abs/2611.39333), currently under peer review). It releases the standalone offline Whisper-Medium algorithm and layer-wise thresholds ([`algorithm/`](algorithm/)), the synthesizable Token-Merging Engine RTL ([`rtl/`](rtl/)), and an on-board Xilinx Alveo U55C FPGA demonstration ([`assets/`](assets/)).
+This repository accompanies our paper **MergeASR: Efficient Automatic Speech Recognition with Lightweight Cache-Based Token Merging** ([arXiv:2611.39333](https://arxiv.org/abs/2611.39333), currently under peer review). It releases a standalone offline **OpenAI Whisper** (Whisper-Medium) reference implementation and layer-wise thresholds ([`algorithm/`](algorithm/)), the synthesizable Token-Merging Engine RTL ([`rtl/`](rtl/)), and an on-board Xilinx Alveo U55C FPGA demonstration ([`assets/`](assets/)).
 
 > [!NOTE]
 > The Alveo U55C FPGA design (130 MHz) is a compact prototype built around a single-slice OpenTPU core (266 GOPS INT8 peak) to validate functional correctness, low hardware overhead, and plug-and-play integration of the TM Engine RTL. End-to-end ASIC speedup, area, and energy results in the paper are evaluated on the full-scale 28 nm architecture (1 GHz, 8.2 TOPS INT8).
 
 ## Live FPGA Demos
 
-On-board measured replays (1× real-time) on a **Xilinx Alveo U55C** (130 MHz) running end-to-end **Whisper-Medium** transcription, comparing dense execution against MergeASR full token merging (Encoder Self-Attention + Encoder MLP + Decoder Cross-KV) with identical transcripts.
+On-board measured replays (1× real-time) on a **Xilinx Alveo U55C** (130 MHz) running end-to-end **OpenAI Whisper** (Whisper-Medium) transcription, comparing dense execution against MergeASR full token merging (Encoder Self-Attention + Encoder MLP + Decoder Cross-KV) with identical transcripts.
 
 | Demo | Utterance | Original (Dense) | MergeASR (Full) | Measured Improvement | Transcript |
 | --- | --- | ---: | ---: | ---: | :---: |
@@ -89,7 +89,7 @@ See [`rtl/README.md`](rtl/README.md) for the module hierarchy and interface prot
 
 ## Quick Start
 
-Our offline **Whisper-Medium** runner attaches directly onto official [`openai-whisper`](https://github.com/openai/whisper) using the exact 24-layer encoder thresholds (0.9100–0.9479) and decoder cross-KV threshold (0.9270) deployed in the U55C prototype (see [`algorithm/thresholds.py`](algorithm/thresholds.py)).
+Our offline **OpenAI Whisper** (Whisper-Medium) runner attaches directly onto official [`openai-whisper`](https://github.com/openai/whisper) using the exact 24-layer encoder thresholds (0.9100–0.9479) and decoder cross-KV threshold (0.9270) deployed in the U55C prototype (see [`algorithm/thresholds.py`](algorithm/thresholds.py)).
 
 ```bash
 pip install -r algorithm/requirements.txt
@@ -121,6 +121,7 @@ See [`algorithm/README.md`](algorithm/README.md) for running on custom audio fil
 │   ├── requirements.txt
 │   ├── mergeasr_core.py              # Standalone Q4 + 2-entry MRU Anchor-Half matching
 │   ├── thresholds.py                 # Whisper-Medium 24-layer thresholds (0.9100–0.9479 / 0.9270)
+│   ├── print_fpga_thresholds.py      # Print/export thresholds and FPGA Q0.16 register values
 │   ├── whisper_patch.py              # Runtime attachment onto official openai-whisper
 │   ├── run_whisper_medium.py         # End-to-end offline Whisper-Medium runner
 │   └── test_core.py                  # Core algorithm & threshold unit tests
