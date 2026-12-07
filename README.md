@@ -7,7 +7,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2611.39333-b31b1b.svg)](https://arxiv.org/abs/2611.39333)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[Live FPGA Demos](#live-fpga-demos) · [FPGA Implementation](#fpga-implementation) · [Hardware Integration](#hardware-integration) · [Quick Start](#quick-start) · [Citation](#citation)
+[Live FPGA Demos](#live-fpga-demos) · [FPGA Implementation](#fpga-implementation) · [Hardware Integration](#hardware-integration) · [Quick Start](#quick-start) · [Citation](#citation) · [Contact](#contact)
 
 </div>
 
@@ -148,3 +148,7 @@ If you find MergeASR useful in your research, please cite our preprint ([arXiv:2
   url     = {https://arxiv.org/abs/2611.39333}
 }
 ```
+
+## Contact
+
+Developed at the [Optical Wireless Lab](https://yuegroup.hkust.edu.hk/home), HKUST. For questions, collaborations, or FPGA bitstream inquiries, please contact **Wenhui Ou** ([Google Scholar](https://scholar.google.com/citations?user=cOd5vUMAAAAJ)) at `wouab [at] connect.ust.hk` or open a GitHub issue.
