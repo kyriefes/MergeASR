@@ -7,7 +7,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2611.39333-b31b1b.svg)](https://arxiv.org/abs/2611.39333)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[Live FPGA Demos](#live-fpga-demos) · [FPGA Implementation](#fpga-implementation) · [Hardware Integration](#hardware-integration) · [Quick Start](#quick-start) · [Citation](#citation) · [Contact](#contact)
+[Demo Video](#60-second-demo-video) · [Live FPGA Demos](#live-fpga-demos) · [FPGA Implementation](#fpga-implementation) · [Hardware Integration](#hardware-integration) · [Quick Start](#quick-start) · [Citation](#citation) · [Contact](#contact)
 
 </div>
 
@@ -17,6 +17,16 @@ This repository accompanies our paper **MergeASR: Efficient Automatic Speech Rec
 
 > [!NOTE]
 > The Alveo U55C FPGA design (130 MHz) is a compact prototype built around a single-slice OpenTPU core (266 GOPS INT8 peak) to validate functional correctness, low hardware overhead, and plug-and-play integration of the TM Engine RTL. End-to-end ASIC speedup, area, and energy results in the paper are evaluated on the full-scale 28 nm architecture (1 GHz, 8.2 TOPS INT8).
+
+## 60-Second Demo Video
+
+<p align="center">
+  <a href="assets/mergeasr_demo.mp4">
+    <img src="assets/mergeasr_demo_cover.jpg" alt="MergeASR 60-Second FPGA Demo Video" width="90%">
+  </a>
+  <br>
+  <em>Click the cover to open the 60-second on-board Xilinx Alveo U55C demo video with audio (<a href="assets/mergeasr_demo.mp4">view in repo</a> · <a href="https://github.com/kyriefes/MergeASR/raw/main/assets/mergeasr_demo.mp4">direct MP4, 720p, 11 MB</a>). Speech excerpts from <a href="https://www.openslr.org/12">LibriSpeech</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</em>
+</p>
 
 ## Live FPGA Demos
 
@@ -118,6 +128,8 @@ See [`algorithm/README.md`](algorithm/README.md) for running on custom audio fil
 ├── README.md
 ├── LICENSE
 ├── assets/
+│   ├── mergeasr_demo.mp4             # 60 s Alveo U55C FPGA demo video (720p, with audio)
+│   ├── mergeasr_demo_cover.jpg       # Clickable thumbnail cover for README demo video
 │   ├── mergeasr_u55c_demo.gif        # Measured Alveo U55C demo 1 (Coastal Dispatch)
 │   ├── mergeasr_u55c_demo_task2.gif  # Measured Alveo U55C demo 2 (David's Task)
 │   ├── u55c_fpga_board.jpg           # Xilinx Alveo U55C hardware testbench photo
