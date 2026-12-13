@@ -20,13 +20,9 @@ This repository accompanies our paper **MergeASR: Efficient Automatic Speech Rec
 
 ## 60-Second Demo Video
 
-<p align="center">
-  <a href="assets/mergeasr_demo.mp4">
-    <img src="assets/mergeasr_demo_cover.jpg" alt="MergeASR 60-Second FPGA Demo Video" width="90%">
-  </a>
-  <br>
-  <em>Click the cover to open the 60-second on-board Xilinx Alveo U55C demo video with audio (<a href="assets/mergeasr_demo.mp4">view in repo</a> · <a href="https://github.com/kyriefes/MergeASR/raw/main/assets/mergeasr_demo.mp4">direct MP4, 720p, 11 MB</a>). Speech excerpts from <a href="https://www.openslr.org/12">LibriSpeech</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</em>
-</p>
+https://github.com/user-attachments/assets/fcdda570-9a14-4a67-9aad-8766c0767a82
+
+*60-second on-board Xilinx Alveo U55C demonstration (720p, with audio) comparing dense Whisper-Medium against MergeASR. Speech excerpts from [LibriSpeech](https://www.openslr.org/12) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).*
 
 ## Live FPGA Demos
 
@@ -128,8 +124,6 @@ See [`algorithm/README.md`](algorithm/README.md) for running on custom audio fil
 ├── README.md
 ├── LICENSE
 ├── assets/
-│   ├── mergeasr_demo.mp4             # 60 s Alveo U55C FPGA demo video (720p, with audio)
-│   ├── mergeasr_demo_cover.jpg       # Clickable thumbnail cover for README demo video
 │   ├── mergeasr_u55c_demo.gif        # Measured Alveo U55C demo 1 (Coastal Dispatch)
 │   ├── mergeasr_u55c_demo_task2.gif  # Measured Alveo U55C demo 2 (David's Task)
 │   ├── u55c_fpga_board.jpg           # Xilinx Alveo U55C hardware testbench photo
